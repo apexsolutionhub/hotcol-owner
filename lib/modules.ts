@@ -1,4 +1,4 @@
-/** Subscribed HotCol modules — keep labels in sync with hotcol-user. */
+/** Subscribed HostPilot modules — keep labels in sync with hotcol-user. */
 
 export const MODULES = {
   credentials: "Credentials(Common)",

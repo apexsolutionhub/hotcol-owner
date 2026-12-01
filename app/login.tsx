@@ -54,7 +54,7 @@ export default function Login() {
             <View className="w-[68px] h-[68px] rounded-2xl bg-primary items-center justify-center mb-1">
               <Ionicons name="storefront" size={30} color="#FFFFFF" />
             </View>
-            <Text className="text-[26px] font-extrabold text-foreground">HotCol Owner</Text>
+            <Text className="text-[26px] font-extrabold text-foreground">HostPilot Owner</Text>
             <Text className="text-sm text-muted-foreground text-center px-4">
               Monitor your cafés and hotels in one place.
             </Text>
@@ -116,7 +116,7 @@ export default function Login() {
           </View>
 
           <Text className="text-xs text-text-faint text-center px-4">
-            Owner access is provisioned by HotCol. Contact support if you cannot
+            Owner access is provisioned by HostPilot. Contact support if you cannot
             sign in.
           </Text>
         </ScrollView>

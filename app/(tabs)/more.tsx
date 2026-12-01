@@ -176,7 +176,7 @@ export default function MoreScreen() {
         </Card>
 
         <Text className="text-center text-xs text-text-faint mt-2">
-          HotCol Owner v{Constants.expoConfig?.version ?? "1.0.0"}
+          HostPilot Owner v{Constants.expoConfig?.version ?? "1.0.0"}
         </Text>
         <View className="h-6" />
       </ScrollView>
@@ -242,7 +242,7 @@ function BillingCard({
             <View className="flex-row items-center gap-2 bg-warning-soft p-3 rounded-lg mt-1">
               <Ionicons name="hourglass-outline" size={15} color="#FBBF24" />
               <Text className="flex-1 text-[13px] font-semibold text-warning">
-                A {billing.pendingPaymentKind} payment is awaiting HotCol approval.
+                A {billing.pendingPaymentKind} payment is awaiting HostPilot approval.
               </Text>
             </View>
           ) : null}
@@ -301,7 +301,7 @@ function SubmitPaymentModal({
       });
       setChannel("");
       setRef("");
-      alert("Submitted", "Your payment was submitted for HotCol approval.", { variant: "success" });
+      alert("Submitted", "Your payment was submitted for HostPilot approval.", { variant: "success" });
       onDone();
     } catch (e: any) {
       setError(e?.message || "Could not submit payment.");

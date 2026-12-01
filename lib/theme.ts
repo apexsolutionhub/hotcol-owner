@@ -10,7 +10,7 @@ export const NAV_THEME = {
   },
 };
 
-/** Design tokens for the HotCol Owner app (dark theme). */
+/** Design tokens for the HostPilot Owner app (dark theme). */
 
 export const C = {
   bg: "#0B1120",

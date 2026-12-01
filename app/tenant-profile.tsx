@@ -102,8 +102,8 @@ export default function TenantProfileScreen() {
       alert(
         "Request sent",
         mode === "add"
-          ? "Your module add request was sent to HotCol for review."
-          : "Your module removal request was sent to HotCol for review.",
+          ? "Your module add request was sent to HostPilot for review."
+          : "Your module removal request was sent to HostPilot for review.",
         { variant: "success" },
       );
       await refresh();

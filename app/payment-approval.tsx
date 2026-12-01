@@ -74,7 +74,7 @@ export default function PaymentApprovalScreen() {
       setReference("");
       alert(
         "Payment submitted",
-        "HotCol will verify the reference. Operational access remains locked until approval.",
+        "HostPilot will verify the reference. Operational access remains locked until approval.",
         { variant: "success" },
       );
       await refresh();
@@ -128,7 +128,7 @@ export default function PaymentApprovalScreen() {
               <EmptyState
                 icon="business-outline"
                 title="No property linked"
-                subtitle="Contact HotCol support to link a property to this owner account."
+                subtitle="Contact HostPilot support to link a property to this owner account."
               />
             </Card>
           ) : (
@@ -189,7 +189,7 @@ export default function PaymentApprovalScreen() {
                   </Text>
                   <Text className="text-[13px] leading-5 text-muted-foreground mt-1">
                     Transfer to the account above, then enter the channel and receipt
-                    reference for HotCol approval.
+                    reference for HostPilot approval.
                   </Text>
                 </View>
                 {pending ? (

@@ -162,7 +162,7 @@ export default function PortfolioScreen() {
             <EmptyState
               icon="business-outline"
               title="No properties linked yet"
-              subtitle="Ask HotCol support to link your cafés / hotels to this owner account."
+              subtitle="Ask HostPilot support to link your cafés / hotels to this owner account."
             />
           </Card>
         ) : (
